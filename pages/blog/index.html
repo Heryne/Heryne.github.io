@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>blog</title>
+    <link rel="stylesheet" href="../../style/blog.css">
+</head>
+<body>
+    <input type="checkbox" id="filter-all" class="state-switch" checked>
+    <input type="checkbox" id="filter-2026" class="state-switch">
+    <input type="checkbox" id="filter-first" class="state-switch">
+    <section class="card">
+        <nav class="navi">
+            <h3>index</h3>
+            <a href="../../index.html">homepage</a>
+            <a href="../bio/index.html">bio</a>
+            <a href="index.html">blog</a>
+            <a href="404.html">medialog</a>
+            <a href="404.html">gallery</a>
+            <a href="404.html">project</a>
+            <div class="divider-dashed"></div>
+            <h3>off-site</h3>
+            <a href="https://heryne.neocities.org/" target="_blank">Neocities</a>
+        </nav>
+        <main class="main">
+            <h1>My Blogs</h1>
+            <div class="divider-solid"></div>
+            <div class="tags">
+                <label for="filter-all" class="filter-tag">All</label>
+                <label for="filter-2026" class="filter-tag">#2026</label>
+                <label for="filter-first" class="filter-tag">#first</label>
+            </div>
+            <div class="no-result" id="noResult">No post</div>
+            <div class="post-list" id="postList">
+                <article class="post-card" data-tags="2026 first">
+                    <h2>First blog</h2>
+                    <p>This is my first blog for new static web.</p>
+                    <a href="posts/2026-11-30.html">read more</a>
+                    <div class="post-meta">
+                        <span>2026/11/30</span>
+                        <span class="post-tag">#2026</span>
+                        <span class="post-tag">#first</span>
+                    </div>
+                </article>
+                <article class="post-card" data-tags="2026">
+                    <h2>Another 2026 post</h2>
+                    <p>just a demo here, it will be deleted when the second blog posted.</p>
+                    <a href="#">read more</a>
+                    <div class="post-meta">
+                        <span>2026/12/01</span>
+                        <span class="post-tag">#2026</span>
+                    </div>
+                </article>
+            </div>
+        </main>
+    </section>
+    <footer>
+        &copy;2026 All rights reserved by Haiyun Chen
+        <br>Powered by Github
+    </footer>
+    <script src="../../javascripts/blog.js"></script>
+</body>
+</html>
