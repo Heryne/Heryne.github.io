@@ -1,4 +1,10 @@
+@font-face {
+    font-family: "pixel32";
+    src: url("../assets/fonts/pix32/Pix32.ttf");
+}
+
 ::selection {
+    background-color: rgba(225, 225, 225, 0.5);
     text-shadow: 0 0 12px rgb(50, 29, 186);
     color: #ffffff;
   }
@@ -20,7 +26,7 @@
 body {
     background-color: rgb(50, 50, 50);
     color: aliceblue;
-    font-family: 'Courier New', Courier, monospace;
+    font-family: 'Courier New', Courier, monospace, pixel32;
 }
 
 a {
@@ -107,6 +113,10 @@ footer {
     background-color: rgba(225, 225, 225, 0.2);
     border-radius: 5px;
     padding: 0 12px;
+}
+
+.update p {
+    margin: 2px;
 }
 
 .blog-update {
