@@ -38,17 +38,28 @@ a:hover {
 }
 
 h3 {
-    font-size: 20px;
+    font-size: 24px;
     margin-bottom: 0;
 }
 
 h4 {
     font-size: 20px;
-    margin-bottom: 0;
+    margin: 0;
 }
 
 wavy {
     text-decoration: 1.5px wavy underline rgb(115, 107, 158);
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+td, th {
+    border: 1px solid;
+    text-align: center;
+    padding: 5px;
 }
 
 footer {
